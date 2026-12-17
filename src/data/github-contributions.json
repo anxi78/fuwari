@@ -3,7 +3,7 @@
   "name": "Anxi",
   "avatarUrl": "https://avatars.githubusercontent.com/u/267028973?u=2c769a6799ac036d9fcd76ad35fae1ca36c8df09&v=4",
   "total": 79,
-  "updatedAt": "2026-12-16T22:56:37.191Z",
+  "updatedAt": "2026-12-17T20:22:15.861Z",
   "days": [
     {
       "date": "2025-12-14",
@@ -1842,6 +1842,11 @@
     },
     {
       "date": "2026-12-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-17",
       "count": 0,
       "level": 0
     }
