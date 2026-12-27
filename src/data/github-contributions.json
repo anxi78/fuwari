@@ -3,43 +3,8 @@
   "name": "Anxi",
   "avatarUrl": "https://avatars.githubusercontent.com/u/267028973?u=2c769a6799ac036d9fcd76ad35fae1ca36c8df09&v=4",
   "total": 85,
-  "updatedAt": "2026-12-26T19:58:08.997Z",
+  "updatedAt": "2026-12-27T20:26:52.572Z",
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1857,6 +1822,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
